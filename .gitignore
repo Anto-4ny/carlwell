@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+/public/media/
+/src/media.generated.js
+*.mp4.original

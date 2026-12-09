@@ -1,0 +1,23 @@
+# Carlwell Kisingu Kituku
+
+> The official portfolio of Carlwell Kisingu Kituku, a Lenana School student in Kenya interested in soccer, agriculture, AI, robotics, learning, and community.
+
+This site introduces Carlwell, his interests, and his work. The website was developed by Antocap, led by Antony Ndambuki.
+
+## Pages
+
+- [Carlwell's portfolio](https://carlwellkituku.co.ke/): About, interests, photos, videos, community, and contact information.
+- [Soccer section](https://carlwellkituku.co.ke/#soccer): Soccer photos and videos.
+- [Agriculture section](https://carlwellkituku.co.ke/#agriculture): Agriculture photos and videos.
+- [AI and robotics section](https://carlwellkituku.co.ke/#robotics): Robotics photos and videos.
+- [Contact section](https://carlwellkituku.co.ke/#contact): Contact Carlwell.
+
+## Agent discovery
+
+- [ARD manifest](https://carlwellkituku.co.ke/.well-known/ard.json): Machine-readable description of this website.
+- [AI catalog](https://carlwellkituku.co.ke/.well-known/ai-catalog.json): Compatible AI resource catalog.
+- [Carlwell portfolio Agent Skill](https://carlwellkituku.co.ke/.well-known/agent-skills/carlwell-portfolio/SKILL.md): Instructions for finding information on the portfolio.
+
+## Optional
+
+- [Home page](https://carlwellkituku.co.ke/): The complete portfolio and its latest published content.

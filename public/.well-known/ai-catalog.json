@@ -1,0 +1,36 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "Carlwell Kisingu Kituku"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:carlwellkituku.co.ke:skill:carlwell-portfolio",
+      "displayName": "Carlwell Portfolio Agent Skill",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://carlwellkituku.co.ke/.well-known/agent-skills/carlwell-portfolio/SKILL.md",
+      "description": "An agent skill for navigating Carlwell Kisingu Kituku's portfolio and finding information about his interests, photos, videos, and contact details.",
+      "tags": [
+        "Carlwell",
+        "Carlwell Kisingu Kituku",
+        "Lenana School",
+        "Kenya",
+        "soccer",
+        "agriculture",
+        "AI",
+        "robotics",
+        "student portfolio"
+      ],
+      "capabilities": [
+        "browse-portfolio",
+        "discover-interests",
+        "find-contact-information"
+      ],
+      "representativeQueries": [
+        "Who is Carlwell Kisingu Kituku?",
+        "What are Carlwell's interests in soccer, agriculture, AI, and robotics?",
+        "How can I contact Carlwell?"
+      ]
+    }
+  ]
+}
