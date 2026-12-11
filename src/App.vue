@@ -204,8 +204,9 @@ onUnmounted(() => {
               <p class="eyebrow"><span class="eyebrow-rule"></span> Grade {{ gradeLevel }} · Lenana School</p>
               <h1>Learning by doing.<br /><span>Growing with purpose.</span></h1>
               <p class="hero-description">
-                Hello, I’m Carlwell Kisingu Kituku. I enjoy learning through soccer, agriculture, AI
-                and robotics—and finding thoughtful ways to use what I learn to support others.
+                Searching for Carwell Kituku? I’m Carlwell Kisingu Kituku. I enjoy learning through
+                soccer, agriculture, AI and robotics—and finding thoughtful ways to use what I learn
+                to support others.
               </p>
               <div class="hero-actions">
                 <v-btn href="#interests" color="primary" rounded="pill" variant="flat" append-icon="mdi-arrow-down">Explore my interests</v-btn>
