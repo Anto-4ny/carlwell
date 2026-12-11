@@ -108,7 +108,7 @@ async function submitForm() {
 
   if (!formspreeEndpoint) {
     formState.value = 'error'
-    formMessage.value = 'The contact form is not connected yet. Please email carwell@gmail.com or use WhatsApp instead.'
+    formMessage.value = 'The contact form is not connected yet. Please email kcarwell31@gmail.com or use WhatsApp instead.'
     return
   }
 
@@ -414,14 +414,14 @@ onUnmounted(() => {
             <h2>Say hello.<br /><span>Start a conversation.</span></h2>
             <p class="contact-intro">Have a question, an idea, or an opportunity to share? I’d be glad to hear from you.</p>
 
-            <a class="contact-method" href="https://wa.me/2547123456789" target="_blank" rel="noopener noreferrer">
+            <a class="contact-method" href="https://wa.me/254722177212" target="_blank" rel="noopener noreferrer">
               <span class="contact-method-icon whatsapp-icon"><v-icon icon="mdi-whatsapp" /></span>
-              <span><strong>WhatsApp</strong><small>0712 345 6789</small></span>
+              <span><strong>WhatsApp</strong><small>+254 722 177 212</small></span>
               <v-icon class="method-arrow" icon="mdi-arrow-top-right" size="18" />
             </a>
-            <a class="contact-method" href="mailto:carwell@gmail.com">
+            <a class="contact-method" href="mailto:kcarwell31@gmail.com">
               <span class="contact-method-icon email-icon"><v-icon icon="mdi-email-outline" /></span>
-              <span><strong>Email</strong><small>carwell@gmail.com</small></span>
+              <span><strong>Email</strong><small>kcarwell31@gmail.com</small></span>
               <v-icon class="method-arrow" icon="mdi-arrow-top-right" size="18" />
             </a>
           </div>
@@ -463,11 +463,11 @@ onUnmounted(() => {
         </div>
         <div class="footer-bottom section-shell">
           <span>© {{ new Date().getFullYear() }} Carlwell Kisingu Kituku</span>
-          <span>Designed by <a href="https://antocapteknologies.com" target="_blank" rel="noopener noreferrer">Antocap Teknologies</a> · <a href="tel:+254757492614">+254 757 492 614</a></span>
+          <span>Designed by Carlwell Kituku · Developed by <a href="https://antocapteknologies.com" target="_blank" rel="noopener noreferrer">Antocap Teknologies</a></span>
         </div>
       </footer>
 
-      <a class="floating-whatsapp" href="https://wa.me/2547123456789" target="_blank" rel="noopener noreferrer" aria-label="Chat with Carlwell on WhatsApp">
+      <a class="floating-whatsapp" href="https://wa.me/254722177212" target="_blank" rel="noopener noreferrer" aria-label="Chat with Carlwell on WhatsApp">
         <v-icon icon="mdi-whatsapp" />
         <span class="whatsapp-notice" aria-hidden="true">1</span>
       </a>
