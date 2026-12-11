@@ -4,9 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "predev": "node scripts/prepare-media.mjs",
+    "predev": "node scripts/prepare-media.mjs && node scripts/generate-seo.mjs",
     "dev": "vite --host 0.0.0.0",
-    "prebuild": "node scripts/prepare-media.mjs",
+    "prebuild": "node scripts/prepare-media.mjs && node scripts/generate-seo.mjs",
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0"
   },

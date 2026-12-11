@@ -9,6 +9,8 @@ const sourceFolders = [
   { key: 'farming', folder: 'Carlwell - Farming' },
   { key: 'robotics', folder: 'Carlwell - Robotics' },
 ]
+const videoSlug = (category, name) =>
+  `${category}-${path.parse(name).name.normalize('NFKD').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`
 
 async function outputIsCurrent(sourcePath, outputPath) {
   try {
@@ -58,6 +60,7 @@ for (const { key, folder } of sourceFolders) {
         type: 'video',
         src: `/media/${key}/${encodeURIComponent(outputName)}`,
         title: `${key === 'farming' ? 'Agriculture' : key === 'robotics' ? 'AI and robotics' : 'Soccer'} video ${videoNumber}`,
+        watchUrl: `/videos/${videoSlug(key, outputName)}/`,
         alt: '',
       })
       continue
@@ -108,6 +111,32 @@ if (!(await outputIsCurrent(faviconSource, faviconOutput))) {
     .webp({ quality: 82 })
     .toFile(faviconOutput)
 }
+
+const socialCardOutput = path.join(publicMedia, 'carlwell-social.webp')
+const socialCardBackground = Buffer.from(`
+  <svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#f8fafc" />
+        <stop offset="1" stop-color="#e8eef5" />
+      </linearGradient>
+    </defs>
+    <rect width="1200" height="630" fill="url(#background)" />
+    <rect x="76" y="106" width="7" height="418" rx="3" fill="#1769aa" />
+    <text x="124" y="254" fill="#17283c" font-family="Arial, sans-serif" font-size="54" font-weight="700">Carlwell Kisingu Kituku</text>
+    <text x="128" y="322" fill="#1769aa" font-family="Arial, sans-serif" font-size="34" font-weight="600">Curious by nature</text>
+    <text x="128" y="394" fill="#536477" font-family="Arial, sans-serif" font-size="25">Soccer · Agriculture · AI · Robotics</text>
+    <text x="128" y="483" fill="#536477" font-family="Arial, sans-serif" font-size="20">Learning by doing. Growing with purpose.</text>
+  </svg>
+`)
+const socialPortrait = await sharp(portraitOutput)
+  .resize(400, 530, { fit: 'cover', position: 'north' })
+  .webp({ quality: 84 })
+  .toBuffer()
+await sharp(socialCardBackground)
+  .composite([{ input: socialPortrait, left: 800, top: 50 }])
+  .webp({ quality: 86, effort: 5 })
+  .toFile(socialCardOutput)
 
 const generatedModule = `export const media = ${JSON.stringify(collections, null, 2)}\n`
 await writeFile(path.join(root, 'src', 'media.generated.js'), generatedModule)

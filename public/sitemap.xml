@@ -1,8 +1,349 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+  xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
-    <loc>https://carlwellkituku.co.ke/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://www.carlwellkituku.com/</loc>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1393.webp</image:loc>
+        <image:title>Soccer photo 1</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1402.webp</image:loc>
+        <image:title>Soccer photo 2</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1407.webp</image:loc>
+        <image:title>Soccer photo 3</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1429.webp</image:loc>
+        <image:title>Soccer photo 4</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1430.webp</image:loc>
+        <image:title>Soccer photo 5</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1431.webp</image:loc>
+        <image:title>Soccer photo 6</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1432.webp</image:loc>
+        <image:title>Soccer photo 7</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1433.webp</image:loc>
+        <image:title>Soccer photo 8</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1435.webp</image:loc>
+        <image:title>Soccer photo 9</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1438.webp</image:loc>
+        <image:title>Soccer photo 10</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1441.webp</image:loc>
+        <image:title>Soccer photo 11</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1442.webp</image:loc>
+        <image:title>Soccer photo 12</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1443.webp</image:loc>
+        <image:title>Soccer photo 13</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1446.webp</image:loc>
+        <image:title>Soccer photo 14</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1447.webp</image:loc>
+        <image:title>Soccer photo 15</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1448.webp</image:loc>
+        <image:title>Soccer photo 16</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1449.webp</image:loc>
+        <image:title>Soccer photo 17</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1450.webp</image:loc>
+        <image:title>Soccer photo 18</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1452.webp</image:loc>
+        <image:title>Soccer photo 19</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1453.webp</image:loc>
+        <image:title>Soccer photo 20</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1454.webp</image:loc>
+        <image:title>Soccer photo 21</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1460.webp</image:loc>
+        <image:title>Soccer photo 22</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1465.webp</image:loc>
+        <image:title>Soccer photo 23</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/1R9C1466.webp</image:loc>
+        <image:title>Soccer photo 24</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/soccer/IMG-20261030-WA0079.webp</image:loc>
+        <image:title>Soccer photo 25</image:title>
+        <image:caption>A soccer moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/farming/IMG-20261030-WA0101.webp</image:loc>
+        <image:title>Agriculture photo 1</image:title>
+        <image:caption>A farming moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/farming/IMG-20261030-WA0103.webp</image:loc>
+        <image:title>Agriculture photo 2</image:title>
+        <image:caption>A farming moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/farming/IMG-20261031-WA0014.webp</image:loc>
+        <image:title>Agriculture photo 3</image:title>
+        <image:caption>A farming moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/farming/IMG-20261031-WA0025(1).webp</image:loc>
+        <image:title>Agriculture photo 4</image:title>
+        <image:caption>A farming moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/farming/IMG-20261031-WA0039.webp</image:loc>
+        <image:title>Agriculture photo 5</image:title>
+        <image:caption>A farming moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/robotics/_DSC1486.webp</image:loc>
+        <image:title>AI and robotics photo 1</image:title>
+        <image:caption>A robotics moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/robotics/_DSC1488.webp</image:loc>
+        <image:title>AI and robotics photo 2</image:title>
+        <image:caption>A robotics moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/robotics/_DSC1491.webp</image:loc>
+        <image:title>AI and robotics photo 3</image:title>
+        <image:caption>A robotics moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/robotics/_DSC1493.webp</image:loc>
+        <image:title>AI and robotics photo 4</image:title>
+        <image:caption>A robotics moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/robotics/_DSC1494.webp</image:loc>
+        <image:title>AI and robotics photo 5</image:title>
+        <image:caption>A robotics moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/robotics/_DSC1496.webp</image:loc>
+        <image:title>AI and robotics photo 6</image:title>
+        <image:caption>A robotics moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/robotics/_DSC1500.webp</image:loc>
+        <image:title>AI and robotics photo 7</image:title>
+        <image:caption>A robotics moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/robotics/_DSC1502.webp</image:loc>
+        <image:title>AI and robotics photo 8</image:title>
+        <image:caption>A robotics moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/robotics/_DSC1503.webp</image:loc>
+        <image:title>AI and robotics photo 9</image:title>
+        <image:caption>A robotics moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/robotics/_DSC1506.webp</image:loc>
+        <image:title>AI and robotics photo 10</image:title>
+        <image:caption>A robotics moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/robotics/_DSC1507.webp</image:loc>
+        <image:title>AI and robotics photo 11</image:title>
+        <image:caption>A robotics moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/robotics/_DSC1508.webp</image:loc>
+        <image:title>AI and robotics photo 12</image:title>
+        <image:caption>A robotics moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/robotics/_DSC1509.webp</image:loc>
+        <image:title>AI and robotics photo 13</image:title>
+        <image:caption>A robotics moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/robotics/_DSC1511.webp</image:loc>
+        <image:title>AI and robotics photo 14</image:title>
+        <image:caption>A robotics moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/robotics/_DSC1514.webp</image:loc>
+        <image:title>AI and robotics photo 15</image:title>
+        <image:caption>A robotics moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/robotics/_DSC1516.webp</image:loc>
+        <image:title>AI and robotics photo 16</image:title>
+        <image:caption>A robotics moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/robotics/_DSC1518.webp</image:loc>
+        <image:title>AI and robotics photo 17</image:title>
+        <image:caption>A robotics moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
+      <image:image>
+        <image:loc>https://www.carlwellkituku.com/media/robotics/_DSC1521.webp</image:loc>
+        <image:title>AI and robotics photo 18</image:title>
+        <image:caption>A robotics moment from Carlwell&apos;s portfolio</image:caption>
+      </image:image>
   </url>
+  <url>
+    <loc>https://www.carlwellkituku.com/videos/</loc>
+  </url>
+      <url>
+        <loc>https://www.carlwellkituku.com/videos/soccer-vid-20261205-wa0080-2/</loc>
+        <image:image>
+          <image:loc>https://www.carlwellkituku.com/video-thumbnails/soccer-vid-20261205-wa0080-2.webp</image:loc>
+          <image:title>Soccer video 01 thumbnail</image:title>
+        </image:image>
+        <video:video>
+          <video:thumbnail_loc>https://www.carlwellkituku.com/video-thumbnails/soccer-vid-20261205-wa0080-2.webp</video:thumbnail_loc>
+          <video:title>Soccer video 01</video:title>
+          <video:description>Soccer video from Carlwell Kisingu Kituku’s portfolio, showcasing his interest in teamwork, training, and the game.</video:description>
+          <video:content_loc>https://www.carlwellkituku.com/media/soccer/VID-20261205-WA0080(2).mp4</video:content_loc>
+          <video:player_loc>https://www.carlwellkituku.com/videos/soccer-vid-20261205-wa0080-2/</video:player_loc>
+        </video:video>
+      </url>
+      <url>
+        <loc>https://www.carlwellkituku.com/videos/farming-vid-20261031-wa0089/</loc>
+        <image:image>
+          <image:loc>https://www.carlwellkituku.com/video-thumbnails/farming-vid-20261031-wa0089.webp</image:loc>
+          <image:title>Agriculture video 01 thumbnail</image:title>
+        </image:image>
+        <video:video>
+          <video:thumbnail_loc>https://www.carlwellkituku.com/video-thumbnails/farming-vid-20261031-wa0089.webp</video:thumbnail_loc>
+          <video:title>Agriculture video 01</video:title>
+          <video:description>Agriculture video from Carlwell Kisingu Kituku’s portfolio, reflecting his interest in crops, animal care, and learning by doing.</video:description>
+          <video:content_loc>https://www.carlwellkituku.com/media/farming/VID-20261031-WA0089.mp4</video:content_loc>
+          <video:player_loc>https://www.carlwellkituku.com/videos/farming-vid-20261031-wa0089/</video:player_loc>
+        </video:video>
+      </url>
+      <url>
+        <loc>https://www.carlwellkituku.com/videos/farming-vid-20261031-wa0092/</loc>
+        <image:image>
+          <image:loc>https://www.carlwellkituku.com/video-thumbnails/farming-vid-20261031-wa0092.webp</image:loc>
+          <image:title>Agriculture video 02 thumbnail</image:title>
+        </image:image>
+        <video:video>
+          <video:thumbnail_loc>https://www.carlwellkituku.com/video-thumbnails/farming-vid-20261031-wa0092.webp</video:thumbnail_loc>
+          <video:title>Agriculture video 02</video:title>
+          <video:description>Agriculture video from Carlwell Kisingu Kituku’s portfolio, reflecting his interest in crops, animal care, and learning by doing.</video:description>
+          <video:content_loc>https://www.carlwellkituku.com/media/farming/VID-20261031-WA0092.mp4</video:content_loc>
+          <video:player_loc>https://www.carlwellkituku.com/videos/farming-vid-20261031-wa0092/</video:player_loc>
+        </video:video>
+      </url>
+      <url>
+        <loc>https://www.carlwellkituku.com/videos/farming-vid-20261031-wa0095/</loc>
+        <image:image>
+          <image:loc>https://www.carlwellkituku.com/video-thumbnails/farming-vid-20261031-wa0095.webp</image:loc>
+          <image:title>Agriculture video 03 thumbnail</image:title>
+        </image:image>
+        <video:video>
+          <video:thumbnail_loc>https://www.carlwellkituku.com/video-thumbnails/farming-vid-20261031-wa0095.webp</video:thumbnail_loc>
+          <video:title>Agriculture video 03</video:title>
+          <video:description>Agriculture video from Carlwell Kisingu Kituku’s portfolio, reflecting his interest in crops, animal care, and learning by doing.</video:description>
+          <video:content_loc>https://www.carlwellkituku.com/media/farming/VID-20261031-WA0095.mp4</video:content_loc>
+          <video:player_loc>https://www.carlwellkituku.com/videos/farming-vid-20261031-wa0095/</video:player_loc>
+        </video:video>
+      </url>
+      <url>
+        <loc>https://www.carlwellkituku.com/videos/farming-vid-20261031-wa0099/</loc>
+        <image:image>
+          <image:loc>https://www.carlwellkituku.com/video-thumbnails/farming-vid-20261031-wa0099.webp</image:loc>
+          <image:title>Agriculture video 04 thumbnail</image:title>
+        </image:image>
+        <video:video>
+          <video:thumbnail_loc>https://www.carlwellkituku.com/video-thumbnails/farming-vid-20261031-wa0099.webp</video:thumbnail_loc>
+          <video:title>Agriculture video 04</video:title>
+          <video:description>Agriculture video from Carlwell Kisingu Kituku’s portfolio, reflecting his interest in crops, animal care, and learning by doing.</video:description>
+          <video:content_loc>https://www.carlwellkituku.com/media/farming/VID-20261031-WA0099.mp4</video:content_loc>
+          <video:player_loc>https://www.carlwellkituku.com/videos/farming-vid-20261031-wa0099/</video:player_loc>
+        </video:video>
+      </url>
+      <url>
+        <loc>https://www.carlwellkituku.com/videos/farming-vid-20261031-wa0102-1/</loc>
+        <image:image>
+          <image:loc>https://www.carlwellkituku.com/video-thumbnails/farming-vid-20261031-wa0102-1.webp</image:loc>
+          <image:title>Agriculture video 05 thumbnail</image:title>
+        </image:image>
+        <video:video>
+          <video:thumbnail_loc>https://www.carlwellkituku.com/video-thumbnails/farming-vid-20261031-wa0102-1.webp</video:thumbnail_loc>
+          <video:title>Agriculture video 05</video:title>
+          <video:description>Agriculture video from Carlwell Kisingu Kituku’s portfolio, reflecting his interest in crops, animal care, and learning by doing.</video:description>
+          <video:content_loc>https://www.carlwellkituku.com/media/farming/VID-20261031-WA0102(1).mp4</video:content_loc>
+          <video:player_loc>https://www.carlwellkituku.com/videos/farming-vid-20261031-wa0102-1/</video:player_loc>
+        </video:video>
+      </url>
+      <url>
+        <loc>https://www.carlwellkituku.com/videos/robotics-cal-reel/</loc>
+        <image:image>
+          <image:loc>https://www.carlwellkituku.com/video-thumbnails/robotics-cal-reel.webp</image:loc>
+          <image:title>AI and robotics video 01 thumbnail</image:title>
+        </image:image>
+        <video:video>
+          <video:thumbnail_loc>https://www.carlwellkituku.com/video-thumbnails/robotics-cal-reel.webp</video:thumbnail_loc>
+          <video:title>AI and robotics video 01</video:title>
+          <video:description>AI and robotics video from Carlwell Kisingu Kituku’s portfolio, sharing his curiosity about technology and new ideas.</video:description>
+          <video:content_loc>https://www.carlwellkituku.com/media/robotics/CAL%20%20REEL.mp4</video:content_loc>
+          <video:player_loc>https://www.carlwellkituku.com/videos/robotics-cal-reel/</video:player_loc>
+        </video:video>
+      </url>
 </urlset>

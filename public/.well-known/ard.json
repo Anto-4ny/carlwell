@@ -5,10 +5,10 @@
   },
   "entries": [
     {
-      "identifier": "urn:air:carlwellkituku.co.ke:skill:carlwell-portfolio",
+      "identifier": "urn:air:carlwellkituku.com:skill:carlwell-portfolio",
       "displayName": "Carlwell Portfolio Agent Skill",
       "type": "text/markdown; profile=\"urn:air:agent-skills\"",
-      "url": "https://carlwellkituku.co.ke/.well-known/agent-skills/carlwell-portfolio/SKILL.md",
+      "url": "https://www.carlwellkituku.com/.well-known/agent-skills/carlwell-portfolio/SKILL.md",
       "description": "An agent skill for navigating Carlwell Kisingu Kituku's portfolio and finding information about his interests, photos, videos, and contact details.",
       "tags": [
         "Carlwell",

@@ -142,7 +142,7 @@ onUnmounted(() => {
         </div>
         <div class="video-caption">
           <span>{{ String(index + 1).padStart(2, '0') }}</span>
-          <strong>{{ item.title }}</strong>
+          <strong><a :href="item.watchUrl">{{ item.title }}</a></strong>
         </div>
       </article>
     </div>

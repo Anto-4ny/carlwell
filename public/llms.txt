@@ -6,18 +6,19 @@ This site introduces Carlwell, his interests, and his work. It was designed by C
 
 ## Pages
 
-- [Carlwell's portfolio](https://carlwellkituku.co.ke/): About, interests, photos, videos, community, and contact information.
-- [Soccer section](https://carlwellkituku.co.ke/#soccer): Soccer photos and videos.
-- [Agriculture section](https://carlwellkituku.co.ke/#agriculture): Agriculture photos and videos.
-- [AI and robotics section](https://carlwellkituku.co.ke/#robotics): Robotics photos and videos.
-- [Contact section](https://carlwellkituku.co.ke/#contact): Contact Carlwell.
+- [Carlwell's portfolio](https://www.carlwellkituku.com/): About, interests, photos, videos, community, and contact information.
+- [Soccer section](https://www.carlwellkituku.com/#soccer): Soccer photos and videos.
+- [Agriculture section](https://www.carlwellkituku.com/#agriculture): Agriculture photos and videos.
+- [AI and robotics section](https://www.carlwellkituku.com/#robotics): Robotics photos and videos.
+- [Contact section](https://www.carlwellkituku.com/#contact): Contact Carlwell.
 
 ## Agent discovery
 
-- [ARD manifest](https://carlwellkituku.co.ke/.well-known/ard.json): Machine-readable description of this website.
-- [AI catalog](https://carlwellkituku.co.ke/.well-known/ai-catalog.json): Compatible AI resource catalog.
-- [Carlwell portfolio Agent Skill](https://carlwellkituku.co.ke/.well-known/agent-skills/carlwell-portfolio/SKILL.md): Instructions for finding information on the portfolio.
+- [ARD manifest](https://www.carlwellkituku.com/.well-known/ard.json): Machine-readable description of this website.
+- [AI catalog](https://www.carlwellkituku.com/.well-known/ai-catalog.json): Compatible AI resource catalog.
+- [Carlwell portfolio Agent Skill](https://www.carlwellkituku.com/.well-known/agent-skills/carlwell-portfolio/SKILL.md): Instructions for finding information on the portfolio.
+- [XML sitemap](https://www.carlwellkituku.com/sitemap.xml): Search-engine sitemap listing portfolio images and video pages.
 
 ## Optional
 
-- [Home page](https://carlwellkituku.co.ke/): The complete portfolio and its latest published content.
+- [Home page](https://www.carlwellkituku.com/): The complete portfolio and its latest published content.

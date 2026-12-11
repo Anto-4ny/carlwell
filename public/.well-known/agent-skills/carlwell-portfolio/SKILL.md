@@ -9,7 +9,7 @@ Use this skill to answer questions about the content published on Carlwell Kisin
 
 ## Find information
 
-- Read the [portfolio home page](https://carlwellkituku.co.ke/) for Carlwell's introduction and background.
+- Read the [portfolio home page](https://www.carlwellkituku.com/) for Carlwell's introduction and background.
 - Use the `#soccer` section for soccer information, photos, and videos.
 - Use the `#agriculture` section for agriculture information, photos, and videos.
 - Use the `#robotics` section for AI and robotics information, photos, and videos.
