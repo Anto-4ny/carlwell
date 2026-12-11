@@ -237,7 +237,6 @@ const videoEntries = videos.map((video) => `      <url>
           <video:title>${escapeXml(video.title)}</video:title>
           <video:description>${escapeXml(video.description)}</video:description>
           <video:content_loc>${escapeXml(`${siteUrl}${video.src}`)}</video:content_loc>
-          <video:player_loc>${escapeXml(`${siteUrl}${video.pageUrl}`)}</video:player_loc>
         </video:video>
       </url>`).join('\n')
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
