@@ -108,7 +108,7 @@ async function submitForm() {
 
   if (!formspreeEndpoint) {
     formState.value = 'error'
-    formMessage.value = 'The contact form is not connected yet. Please email kcarwell31@gmail.com or use WhatsApp instead.'
+    formMessage.value = 'The contact form is not connected yet. Please email kcarlwell31@gmail.com or use WhatsApp instead.'
     return
   }
 
@@ -419,9 +419,9 @@ onUnmounted(() => {
               <span><strong>WhatsApp</strong><small>+254 722 177 212</small></span>
               <v-icon class="method-arrow" icon="mdi-arrow-top-right" size="18" />
             </a>
-            <a class="contact-method" href="mailto:kcarwell31@gmail.com">
+            <a class="contact-method" href="mailto:kcarlwell31@gmail.com">
               <span class="contact-method-icon email-icon"><v-icon icon="mdi-email-outline" /></span>
-              <span><strong>Email</strong><small>kcarwell31@gmail.com</small></span>
+              <span><strong>Email</strong><small>kcarlwell31@gmail.com</small></span>
               <v-icon class="method-arrow" icon="mdi-arrow-top-right" size="18" />
             </a>
           </div>
